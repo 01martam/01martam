@@ -10,6 +10,7 @@ Tipus de llenguatge que conec:
 - Java
 - C++
 - Html
+- LaTeX
 
 Vull apendre (més):
 - MATLAB
