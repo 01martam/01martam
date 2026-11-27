@@ -4,6 +4,7 @@ Actualment treballant en _______
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=01martam&theme=tokyonight&locale=ca&layout=compact)
 
 Actualment estic aprenent els llenguatges Python i Java.
+
 Tipus de llenguatge que conec:
 - C
 - R
