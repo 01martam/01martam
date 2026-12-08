@@ -1,7 +1,7 @@
 ## Hola👋
 Actualment treballant en [Futbol](https://github.com/01martam/Futbol_xapa) amb python
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=01martam&theme=tokyonight&locale=ca&layout=compact)
+![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=01martam&theme=tokyonight&locale=ca&layout=compact)
 
 Actualment estic aprenent els llenguatges Python i Java.
 
@@ -19,7 +19,7 @@ Vull apendre (més):
 - MATLAB
 - SQL
 
-![Estadístiques de GitHub](https://github-readme-stats.vercel.app/api?username=01martam&show_icons=true&theme=tokyonight&locale=ca&count_private=true&include_all_commits=true)
+![Estadístiques de GitHub](https://github-stats-extended.vercel.app/api?username=01martam&show_icons=true&theme=tokyonight&locale=ca&count_private=true&include_all_commits=true)
 <!--
 **01martam/01martam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
